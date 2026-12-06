@@ -15,9 +15,9 @@ sidebar:
   # Sidebar links
   email: dfissore99 [at] gmail.com
   # phone: +39 331 3533735
-  # timezone: Europe/Paris
+  timezone: Europe/Paris
   # citizenship: Italian
-  website: #do not add http://
+  website: dfissore.github.io #do not add http://
   linkedin: davide-fissore
   xing:
   github: dfissore
@@ -57,10 +57,13 @@ sidebar:
 career-profile:
   title: Career Profile
   summary: |
-    My research interests lie at the intersection of type theory, logic
-    programming, and proof assistants. I am particularly interested in strongly
-    typed languages and in developing efficient, verified tools for formal
-    reasoning.
+    Computer scientist with a PhD in type theory and logic programming, specialized
+    in proof assistants, extensible type-class systems, and static program analysis.
+    Experienced in designing and implementing research prototypes in OCaml and
+    Lambda-Prolog, integrating tools into established open-source ecosystems, and
+    communicating results through publications and teaching. Seeking to apply
+    formal methods, software engineering, and language tooling expertise to
+    research and engineering projects.
 
 education:
   title: Education
@@ -70,44 +73,52 @@ education:
       start-time: 2023
       end-time: 2026
       details: |
-        Research in type theory and logic programming, aiming at a
-        versatile type-class solver for the Rocq proof assistant and a static
-        determinacy checker for Elpi programs.
+        Doctoral research on type theory and logic programming, with applications to
+        the Rocq proof assistant and Elpi. Developed a versatile type-class solver
+        and a static determinacy checker for Elpi programs, combining formal design,
+        implementation, experimentation, and scientific publication.
     - degree: MSc in Computer Science
       university: Université Côte d'Azur
       start-time: 2021
       end-time: 2023
       details: |
-        Relevant courses: graph theory, logic, Boolean networks, type theory,
+        Advanced studies in graph theory, logic, Boolean networks, type theory,
         complexity, constraint programming, linear programming, and artificial
-        intelligence.
+        intelligence. Master's work focused on language theory and proof assistants.
     - degree: BSc in Computer Science
       university: Université Côte d'Azur
       start-time: 2018
       end-time: 2021
       details: |
-        The curriculum covered Java, Python, C, OCaml, Lisp, JavaScript, MySQL,
-        data structures, networking, and telecommunications.
+        Solid foundation in Java, Python, C, OCaml, Lisp, JavaScript, SQL, data
+        structures, networking, and telecommunications.
 
 experiences:
   title: Experiences
   info:
-    - role: Internship in type theory
+    - role: Doctoral Researcher in Computer Science
+      time: October 2023 $\rightarrow$ October 2026
+      company: INRIA, Université Côte d'Azur
+      details: |
+        Designed and implemented research software for type theory and logic
+        programming. Developed an extensible type-class solver for the Rocq proof
+        assistant and a static determinacy checker for Elpi programs. Contributed to
+        open-source components, evaluated prototypes experimentally, authored
+        publications, and presented results at international conferences.
+    - role: Research Intern — Type Theory
       time: March 2023 $\rightarrow$ August 2023
       company: INRIA, Sophia Antipolis
       details: |
-        Developed a new type-class solver for the Rocq proof assistant using Elpi,
-        a logic programming language derived from Prolog with support for binders
-        and constraints. Integrated the solver with Rocq-Elpi to provide a readable,
-        customizable, and user-friendly implementation.
-    - role: Internship in language theory
+        Designed and developed a type-class solver for the Rocq proof assistant using
+        Elpi. Integrated the implementation with the Rocq-Elpi ecosystem and improved
+        readability, customizability, and usability for library authors.
+    - role: Research Intern — Language Theory
       time: June 2022 $\rightarrow$ August 2022
-      company: I3S, Sophia Antipolis
+      company: I3S Laboratory, Sophia Antipolis
       details: |
-        Studied active automata learning, an approach in which a learner
-        reconstructs an unknown regular language by querying a teacher through
-        membership and equivalence queries. Applied this framework to visibly
-        pushdown grammars, including their application to XML-like languages.
+        Studied active automata learning through membership and equivalence queries.
+        Applied learning techniques to visibly pushdown grammars and investigated
+        XML-like language applications, from algorithmic analysis to implementation.
 
 teaching:
   title: Teaching at Université Côte d'Azur
@@ -145,11 +156,6 @@ teaching:
 #         Praesent felis nibh, eleifend id eleifend id, dictum id enim.
 #         Praesent venenatis erat non augue suscipit consectetur.
 
-#         Second paragraph. Sed eleifend enim ante, vitae efficitur purus
-#         fringilla vel. Ut euismod, sem sed vulputate venenatis,
-#         justo diam viverra velit, sed rhoncus leo leo eu justo.
-#         Suspendisse placerat risus ante, sed porta nisi blandit at.
-
 projects:
   title: Projects
   # intro: >
@@ -159,47 +165,38 @@ projects:
     - title: Elpi Formalization
       link: https://github.com/dfissore/elpi-formalization
       tagline: |
-        A formalization of the Elpi programming language in Rocq.
-    - title: tc - A type-class solver for Rocq in Elpi
+        An ongoing, incomplete formalization of the Elpi language in Rocq. The project
+        currently implements standard Prolog and includes a correctness proof for the
+        first-order determinacy checker. The final goal is to formalize Elpi's
+        language features, including higher-order unification in the pattern fragment.
+    - title: tc — Type-Class Solver for Rocq in Elpi
       link: https://github.com/LPCIC/coq-elpi/tree/master/apps/tc
       tagline: |
-        A type-class solver written using the
-        [coq-elpi](https://github.com/LPCIC/coq-elpi) framework (the subject of my
-        PhD thesis).
+        An extensible type-class solver integrated with
+        [coq-elpi](https://github.com/LPCIC/coq-elpi), designed as the subject of my
+        PhD research and for use in larger Rocq developments.
     - title: Learning-and-More
       link: https://dfissore.github.io/Learning-And-More?Home
       tagline: |
-        A collection of active-learning algorithms, ranging from Angluin's
-        **L*** algorithm to **TTT-VPA**.
+        An implementation and visualization of active-learning algorithms, including
+        **L*** and **TTT-VPA**, for exploring learning models and visibly pushdown
+        automata.
     - title: All Interval Series
       link: https://github.com/dfissore/All-Intervall-Series
       tagline: |
-        A Java solver using
-        [Choco-solver](https://github.com/chocoteam/choco-solver), evaluating
-        several implementations and using symmetry breaking to improve
-        performance.
+        A Java constraint-solving implementation using
+        [Choco-solver](https://github.com/chocoteam/choco-solver), with multiple
+        solution strategies and symmetry breaking for improved performance.
     - title: Time To Tank
       link: https://www.youtube.com/watch?v=63MywJ9FYEg&t=2s&ab_channel=D.N.AGameProduction
       tagline: |
-        A 3D game written in JavaScript using the Babylon.js framework. This game
-        was part of a competition in which we won second prize, *TOP du TOP*
-        ([here](https://ds4h.univ-cotedazur.fr/retour-sur-la-remise-des-prix-games-on-web-2022)
-        is a link to the award ceremony).
+        A 3D JavaScript game developed with the Babylon.js framework as part of a
+        competition, where the team received second prize in the *TOP du TOP* awards.
     - title: Cryptator
       link: https://github.com/arnaud-m/cryptator
       tagline: |
-        A cryptarithm solver based on constraint programming.
-
-# oss:
-#     title: OSS Contributions
-#     intro: >
-#       You can list your open source software contributions in this
-#       section. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-#       Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
-#     contributions:
-#       - title: Tempo
-#         link: "#"
-#         tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
+        A cryptarithm solver based on constraint programming and experimental
+        search strategies.
 
 publications:
   title: Publications
