@@ -1,33 +1,45 @@
 ---
-layout: post
+layout: page
 # the default layout is 'page'
-icon: fas fas fa-home
+icon: fas fa-home
 order: 1
 ---
 
 
-## About me
+## Hi, I am Davide
 
-{{ site.data.cv-data.career-profile.summary | markdownify }}
+I recently completed a PhD at INRIA and Université Côte d’Azur, working on type
+theory, logic programming, proof assistants, and static program analysis.
 
-## A short list of my projects
+My research focuses on the **Rocq proof assistant** and **Elpi**, developing
+extensible type-class systems and tools for formal reasoning.
 
-During my experience as a computer scientist, I have realized different
-projects. I would like to list some of them:
+[View my CV](/cv/) · [GitHub](https://github.com/dfissore)
+
+## Selected projects
 
 <style>
   .proj-item p {
     display: contents;
   }
 </style>
+
 {% assign projects = site.data.cv-data.projects %}
 <ul>
 {% for project in projects.assignments %}
+  {% if project.title contains "Elpi Formalization" or project.title contains "tc —" or project.title contains "Learning-and-More" or project.title contains "All Interval Series" %}
     <li class="proj-item">
-      {% if project.link %} <a href="{{ project.link }}">{{ project.title }}</a>
-      {% else %} <li>{{ project.title }}</li>
-      {% endif %}:
+      {% if project.link %}<a href="{{ project.link }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}:
       {{ project.tagline | markdownify }}
     </li>
+  {% endif %}
 {% endfor %}
 </ul>
+
+## Selected publications
+
+- **Determinacy Checking for Elpi** — Davide Fissore and Enrico Tassi, PADL'26.
+- **Higher-Order unification for free!** — Davide Fissore and Enrico Tassi, PPDP'24.
+- **A new Type-Class solver for Coq in Elpi** — Davide Fissore and Enrico Tassi, The Coq Workshop 2023.
+
+View all [publications](/publications) and my [full CV](/cv/)
