@@ -294,9 +294,17 @@
     
 
     
+    <li class="timezone"><i class="fas fa-clock"></i>
+      <a href="">Europe/Paris</a>
+    </li>
+    
 
     
 
+    
+    <li class="website"><i class="fas fa-globe-americas"></i>
+      <a href="http://dfissore.github.io" target="_blank">dfissore.github.io</a>
+    </li>
     
 
     
@@ -419,10 +427,13 @@
   </h2>
 
   <div class="summary">
-    <p>My research interests lie at the intersection of type theory, logic
-programming, and proof assistants. I am particularly interested in strongly
-typed languages and in developing efficient, verified tools for formal
-reasoning.</p>
+    <p>Computer scientist with a PhD in type theory and logic programming, specialized
+in proof assistants, extensible type-class systems, and static program analysis.
+Experienced in designing and implementing research prototypes in OCaml and
+Lambda-Prolog, integrating tools into established open-source ecosystems, and
+communicating results through publications and teaching. Seeking to apply
+formal methods, software engineering, and language tooling expertise to
+research and engineering projects.</p>
 
   </div><!--//summary-->
     
@@ -454,9 +465,10 @@ reasoning.</p>
 
       
       <div class="details">
-        <p>Research in type theory and logic programming, aiming at a
-versatile type-class solver for the Rocq proof assistant and a static
-determinacy checker for Elpi programs.</p>
+        <p>Doctoral research on type theory and logic programming, with applications to
+the Rocq proof assistant and Elpi. Developed a versatile type-class solver
+and a static determinacy checker for Elpi programs, combining formal design,
+implementation, experimentation, and scientific publication.</p>
 
       </div><!--//details-->
       
@@ -477,9 +489,9 @@ determinacy checker for Elpi programs.</p>
 
       
       <div class="details">
-        <p>Relevant courses: graph theory, logic, Boolean networks, type theory,
+        <p>Advanced studies in graph theory, logic, Boolean networks, type theory,
 complexity, constraint programming, linear programming, and artificial
-intelligence.</p>
+intelligence. Master’s work focused on language theory and proof assistants.</p>
 
       </div><!--//details-->
       
@@ -500,8 +512,8 @@ intelligence.</p>
 
       
       <div class="details">
-        <p>The curriculum covered Java, Python, C, OCaml, Lisp, JavaScript, MySQL,
-data structures, networking, and telecommunications.</p>
+        <p>Solid foundation in Java, Python, C, OCaml, Lisp, JavaScript, SQL, data
+structures, networking, and telecommunications.</p>
 
       </div><!--//details-->
       
@@ -527,20 +539,21 @@ data structures, networking, and telecommunications.</p>
     <div class="meta">
 
       <div class="upper-row">
-        <h3 class="job-title">Internship in type theory</h3>
-        <div class="time">March 2023 $\rightarrow$ August 2023</div>
+        <h3 class="job-title">Doctoral Researcher in Computer Science</h3>
+        <div class="time">October 2023 $\rightarrow$ October 2026</div>
       </div><!--//upper-row-->
 
-      <div class="company">INRIA, Sophia Antipolis</div>
+      <div class="company">INRIA, Université Côte d'Azur</div>
 
     </div><!--//meta-->
 
     
     <div class="details">
-      <p>Developed a new type-class solver for the Rocq proof assistant using Elpi,
-a logic programming language derived from Prolog with support for binders
-and constraints. Integrated the solver with Rocq-Elpi to provide a readable,
-customizable, and user-friendly implementation.</p>
+      <p>Designed and implemented research software for type theory and logic
+programming. Developed an extensible type-class solver for the Rocq proof
+assistant and a static determinacy checker for Elpi programs. Contributed to
+open-source components, evaluated prototypes experimentally, authored
+publications, and presented results at international conferences.</p>
 
     </div><!--//details-->
     
@@ -552,20 +565,43 @@ customizable, and user-friendly implementation.</p>
     <div class="meta">
 
       <div class="upper-row">
-        <h3 class="job-title">Internship in language theory</h3>
-        <div class="time">June 2022 $\rightarrow$ August 2022</div>
+        <h3 class="job-title">Research Intern — Type Theory</h3>
+        <div class="time">March 2023 $\rightarrow$ August 2023</div>
       </div><!--//upper-row-->
 
-      <div class="company">I3S, Sophia Antipolis</div>
+      <div class="company">INRIA, Sophia Antipolis</div>
 
     </div><!--//meta-->
 
     
     <div class="details">
-      <p>Studied active automata learning, an approach in which a learner
-reconstructs an unknown regular language by querying a teacher through
-membership and equivalence queries. Applied this framework to visibly
-pushdown grammars, including their application to XML-like languages.</p>
+      <p>Designed and developed a type-class solver for the Rocq proof assistant using
+Elpi. Integrated the implementation with the Rocq-Elpi ecosystem and improved
+readability, customizability, and usability for library authors.</p>
+
+    </div><!--//details-->
+    
+
+  </div><!--//item-->
+  
+  <div class="item">
+
+    <div class="meta">
+
+      <div class="upper-row">
+        <h3 class="job-title">Research Intern — Language Theory</h3>
+        <div class="time">June 2022 $\rightarrow$ August 2022</div>
+      </div><!--//upper-row-->
+
+      <div class="company">I3S Laboratory, Sophia Antipolis</div>
+
+    </div><!--//meta-->
+
+    
+    <div class="details">
+      <p>Studied active automata learning through membership and equivalence queries.
+Applied learning techniques to visibly pushdown grammars and investigated
+XML-like language applications, from algorithmic analysis to implementation.</p>
 
     </div><!--//details-->
     
@@ -577,8 +613,26 @@ pushdown grammars, including their application to XML-like languages.</p>
 <!--//section-->
 
 <style>
-  .publications-section p{
+  .publications-section p {
     margin-bottom: 0;
+  }
+
+  .publications-section ul {
+    margin-bottom: 0;
+  }
+
+  .publications-section li {
+    margin-bottom: 4px;
+  }
+
+  .publications-section .publication-authors,
+  .publications-section .publication-conference,
+  .publications-section .publication-year {
+    display: inline;
+  }
+
+  .publications-section .publication-authors {
+    font-style: italic;
   }
 </style>
 
@@ -596,43 +650,38 @@ pushdown grammars, including their application to XML-like languages.</p>
   <ul>
     
       <li>
-         <a href="https://inria.hal.science/hal-05026472v2">Determinacy Checking for Elpi</a>
-        
-        <div class="publication-authors"><p><code class="language-plaintext highlighter-rouge">Davide Fissore</code>, Enrico Tassi</p>
-</div>
-        <div class="publication-conference">PADL'26</div>
+        <a href="https://inria.hal.science/hal-05026472v2">Determinacy Checking for Elpi</a>
+        — <span class="publication-authors">`Davide Fissore`, Enrico Tassi</span>
+        — <span class="publication-conference">PADL'26</span>
+        <span class="publication-year">(2026)</span>
       </li>
     
       <li>
-         <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11272639">Cryptarithmetic Playtime</a>
-        
-        <div class="publication-authors"><p>Arnaud Malapert, Marie Pelleau, Margaux Schmied, <code class="language-plaintext highlighter-rouge">Davide Fissore</code></p>
-</div>
-        <div class="publication-conference">ICTAI'25</div>
+        <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11272639">Cryptarithmetic Playtime</a>
+        — <span class="publication-authors">Arnaud Malapert, Marie Pelleau, Margaux Schmied, `Davide Fissore`</span>
+        — <span class="publication-conference">ICTAI'25</span>
+        <span class="publication-year">(2025)</span>
       </li>
     
       <li>
-         <a href="https://inria.hal.science/hal-04547069v2">Higher-Order unification for free!</a>
-        
-        <div class="publication-authors"><p><code class="language-plaintext highlighter-rouge">Davide Fissore</code>, Enrico Tassi</p>
-</div>
-        <div class="publication-conference">PPDP'24</div>
+        <a href="https://inria.hal.science/hal-04547069v2">Higher-Order unification for free!</a>
+        — <span class="publication-authors">`Davide Fissore`, Enrico Tassi</span>
+        — <span class="publication-conference">PPDP'24</span>
+        <span class="publication-year">(2024)</span>
       </li>
     
       <li>
-         <a href="https://inria.hal.science/hal-04467855">A new Type-Class solver for Coq in Elpi</a>
-        
-        <div class="publication-authors"><p><code class="language-plaintext highlighter-rouge">Davide Fissore</code>, Enrico Tassi</p>
-</div>
-        <div class="publication-conference">The Coq Workshop, 2023</div>
+        <a href="https://inria.hal.science/hal-04467855">A new Type-Class solver for Coq in Elpi</a>
+        — <span class="publication-authors">`Davide Fissore`, Enrico Tassi</span>
+        — <span class="publication-conference">The Coq Workshop, 2023</span>
+        <span class="publication-year">(2023)</span>
       </li>
     
       <li>
-         <a href="https://pfia23.icube.unistra.fr/conferences/jfpc/Actes_CH_PFIA2023__3_.pdf#page=93">Jouer avec des Cryptarithmes en Programmation par Contraintes</a>
+        <a href="https://pfia23.icube.unistra.fr/conferences/jfpc/Actes_CH_PFIA2023__3_.pdf#page=93">Jouer avec des Cryptarithmes en Programmation par Contraintes</a>
+        — <span class="publication-authors">Arnaud Malapert, Margaux Schmied, `Davide Fissore`, Marie Pelleau, Ambre Picard Machetto</span>
+        — <span class="publication-conference">JFPC, 2023 - (pag. 96-101)</span>
         
-        <div class="publication-authors"><p>Arnaud Malapert, Margaux Schmied, <code class="language-plaintext highlighter-rouge">Davide Fissore</code>, Marie Pelleau, Ambre Picard Machetto</p>
-</div>
-        <div class="publication-conference">JFPC, 2023 - (pag. 96-101)</div>
       </li>
     
   </ul>
@@ -773,51 +822,53 @@ pushdown grammars, including their application to XML-like languages.</p>
       <li>
          <a href="https://github.com/dfissore/elpi-formalization">Elpi Formalization</a>
         
-        <div class="project-tagline"><p>A formalization of the Elpi programming language in Rocq.</p>
+        <div class="project-tagline"><p>An ongoing, incomplete formalization of the Elpi language in Rocq. The project
+currently implements standard Prolog and includes a correctness proof for the
+first-order determinacy checker. The final goal is to formalize Elpi’s
+language features, including higher-order unification in the pattern fragment.</p>
 </div>
       </li>
     
       <li>
-         <a href="https://github.com/LPCIC/coq-elpi/tree/master/apps/tc">tc - A type-class solver for Rocq in Elpi</a>
+         <a href="https://github.com/LPCIC/coq-elpi/tree/master/apps/tc">tc — Type-Class Solver for Rocq in Elpi</a>
         
-        <div class="project-tagline"><p>A type-class solver written using the
-<a href="https://github.com/LPCIC/coq-elpi">coq-elpi</a> framework (the subject of my
-PhD thesis).</p>
+        <div class="project-tagline"><p>An extensible type-class solver integrated with
+<a href="https://github.com/LPCIC/coq-elpi">coq-elpi</a>, designed as the subject of my
+PhD research and for use in larger Rocq developments.</p>
 </div>
       </li>
     
       <li>
          <a href="https://dfissore.github.io/Learning-And-More?Home">Learning-and-More</a>
         
-        <div class="project-tagline"><p>A collection of active-learning algorithms, ranging from Angluin’s
-<strong>L</strong>* algorithm to <strong>TTT-VPA</strong>.</p>
+        <div class="project-tagline"><p>An implementation and visualization of active-learning algorithms, including
+<strong>L</strong>* and <strong>TTT-VPA</strong>, for exploring learning models and visibly pushdown
+automata.</p>
 </div>
       </li>
     
       <li>
          <a href="https://github.com/dfissore/All-Intervall-Series">All Interval Series</a>
         
-        <div class="project-tagline"><p>A Java solver using
-<a href="https://github.com/chocoteam/choco-solver">Choco-solver</a>, evaluating
-several implementations and using symmetry breaking to improve
-performance.</p>
+        <div class="project-tagline"><p>A Java constraint-solving implementation using
+<a href="https://github.com/chocoteam/choco-solver">Choco-solver</a>, with multiple
+solution strategies and symmetry breaking for improved performance.</p>
 </div>
       </li>
     
       <li>
          <a href="https://www.youtube.com/watch?v=63MywJ9FYEg&amp;t=2s&amp;ab_channel=D.N.AGameProduction">Time To Tank</a>
         
-        <div class="project-tagline"><p>A 3D game written in JavaScript using the Babylon.js framework. This game
-was part of a competition in which we won second prize, <em>TOP du TOP</em>
-(<a href="https://ds4h.univ-cotedazur.fr/retour-sur-la-remise-des-prix-games-on-web-2022">here</a>
-is a link to the award ceremony).</p>
+        <div class="project-tagline"><p>A 3D JavaScript game developed with the Babylon.js framework as part of a
+competition, where the team received second prize in the <em>TOP du TOP</em> awards.</p>
 </div>
       </li>
     
       <li>
          <a href="https://github.com/arnaud-m/cryptator">Cryptator</a>
         
-        <div class="project-tagline"><p>A cryptarithm solver based on constraint programming.</p>
+        <div class="project-tagline"><p>A cryptarithm solver based on constraint programming and experimental
+search strategies.</p>
 </div>
       </li>
     

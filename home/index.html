@@ -39,13 +39,13 @@
 <meta property="og:url" content="https://dfissore.github.io/home/" />
 <meta property="og:site_name" content="Davide Fissore" />
 <meta property="og:type" content="article" />
-<meta property="article:published_time" content="2026-12-04T09:25:41+01:00" />
-<meta property="article:modified_time" content="2026-11-25T11:56:51+01:00" />
+<meta property="article:published_time" content="2026-12-06T17:23:02+01:00" />
+<meta property="article:modified_time" content="2026-12-06T17:22:06+01:00" />
 <meta property="og:image" content="https://dfissore.github.io/assets/img/favicons/android-chrome-192x192.png" /><meta name="twitter:card" content="summary_large_image" />
       <meta property="twitter:image" content="https://dfissore.github.io/assets/img/favicons/android-chrome-192x192.png" />
 <meta name="twitter:title" content="Home" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-11-25T11:56:51+01:00","datePublished":"2026-12-04T09:25:41+01:00","description":"About me","headline":"Home","mainEntityOfPage":{"@type":"WebPage","@id":"https://dfissore.github.io/home/"},"url":"https://dfissore.github.io/home/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-06T17:22:06+01:00","datePublished":"2026-12-06T17:23:02+01:00","description":"About me","headline":"Home","mainEntityOfPage":{"@type":"WebPage","@id":"https://dfissore.github.io/home/"},"url":"https://dfissore.github.io/home/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -581,13 +581,13 @@
 
 <time
   
-  data-ts="1795604211"
+  data-ts="1796574126"
   data-df="ll"
   
     data-bs-toggle="tooltip" data-bs-placement="bottom"
   
 >
-  Nov 25, 2026
+  Dec  6, 2026
 </time>
 
         </span>
@@ -634,7 +634,7 @@
   class="readtime"
   data-bs-toggle="tooltip"
   data-bs-placement="bottom"
-  title="168 words"
+  title="250 words"
 >
   <em>1 min</em> read</span>
 
@@ -646,41 +646,13 @@
   <div class="content">
     <h2 id="about-me"><span class="me-2">About me</span><a href="#about-me" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h2>
 
-<p>Creative and curious, I like theoretical and practical computer science. I’m
-interested in strongly typed programming languages which use logic or functional
-programming paradigms.</p>
-
-<!-- ## Some words about my research
-
-I am currently studying a new [type class
-solver](https://coq.inria.fr/doc/V8.19.0/refman/addendum/type-classes.html)
-solver for [Coq](https://github.com/coq/coq) written in
-[Elpi](https://github.com/LPCIC/elpi). The principal goal is to provide an
-alternative to the original Coq solver that users can easily customize and
-adapt to behave as they would expect in their libraries. The main directions of my
-research include:
-
-- transposing the unification algorithm of the object language (coq) into the
-  meta language (elpi) logic up to $\eta\beta$-equivalence. For instance, given
-  two terms of the object language, we aim to transform them into terms of the
-  meta language. These second terms can then be unified by the meta
-  language providing (if needed) instantiation of unification variables. If the
-  unification succeed, the instantiated variables in the meta-language are
-  linked to the unification variables of the object language. The substitution
-  given to the object language by the meta language is the most general one.
-- introducing a static check on instance creation so that some property of the
-  class can be verified. For example, if the class should behave as a function,
-  the Elpi instance compiler should verify whether the newly created instance still
-  guarantees the class to be functional. This feature should inform the user,
-  for example, if they are creating an instance overlapping with already existing
-  instances
-- specializing the program on specific goals so that the specialized version of
-  the program cane to solve quickly difficult goals
-- *wish:* studying a first-order (or even higher-order) memoization process in the solver so that
-  any goal encountered in the current search is stored in a dedicated memory.
-  This memory is then used to verify if a new goal has already been seen in a
-  previous search, and, if so, the memoisation algorithm should immediately determine
-  if that goal has a solution or not. -->
+<p>Computer scientist with a PhD in type theory and logic programming, specialized
+in proof assistants, extensible type-class systems, and static program analysis.
+Experienced in designing and implementing research prototypes in OCaml and
+Lambda-Prolog, integrating tools into established open-source ecosystems, and
+communicating results through publications and teaching. Seeking to apply
+formal methods, software engineering, and language tooling expertise to
+research and engineering projects.</p>
 
 <h2 id="a-short-list-of-my-projects"><span class="me-2">A short list of my projects</span><a href="#a-short-list-of-my-projects" class="anchor text-muted"><i class="fas fa-hashtag"></i></a></h2>
 
@@ -698,51 +670,53 @@ projects. I would like to list some of them:</p>
     <li class="proj-item">
        <a href="https://github.com/dfissore/elpi-formalization">Elpi Formalization</a>
       :
-      <p>A formalization of the Elpi programming language in Rocq.</p>
+      <p>An ongoing, incomplete formalization of the Elpi language in Rocq. The project
+currently implements standard Prolog and includes a correctness proof for the
+first-order determinacy checker. The final goal is to formalize Elpi’s
+language features, including higher-order unification in the pattern fragment.</p>
 
     </li>
 
     <li class="proj-item">
-       <a href="https://github.com/LPCIC/coq-elpi/tree/master/apps/tc">tc - A type-class solver for Rocq in Elpi</a>
+       <a href="https://github.com/LPCIC/coq-elpi/tree/master/apps/tc">tc — Type-Class Solver for Rocq in Elpi</a>
       :
-      <p>A type-class solver written using the
-<a href="https://github.com/LPCIC/coq-elpi">coq-elpi</a> framework (the subject of my
-PhD thesis).</p>
+      <p>An extensible type-class solver integrated with
+<a href="https://github.com/LPCIC/coq-elpi">coq-elpi</a>, designed as the subject of my
+PhD research and for use in larger Rocq developments.</p>
 
     </li>
 
     <li class="proj-item">
        <a href="https://dfissore.github.io/Learning-And-More?Home">Learning-and-More</a>
       :
-      <p>A collection of active-learning algorithms, ranging from Angluin’s
-<strong>L</strong>* algorithm to <strong>TTT-VPA</strong>.</p>
+      <p>An implementation and visualization of active-learning algorithms, including
+<strong>L</strong>* and <strong>TTT-VPA</strong>, for exploring learning models and visibly pushdown
+automata.</p>
 
     </li>
 
     <li class="proj-item">
        <a href="https://github.com/dfissore/All-Intervall-Series">All Interval Series</a>
       :
-      <p>A Java solver using
-<a href="https://github.com/chocoteam/choco-solver">Choco-solver</a>, evaluating
-several implementations and using symmetry breaking to improve
-performance.</p>
+      <p>A Java constraint-solving implementation using
+<a href="https://github.com/chocoteam/choco-solver">Choco-solver</a>, with multiple
+solution strategies and symmetry breaking for improved performance.</p>
 
     </li>
 
     <li class="proj-item">
        <a href="https://www.youtube.com/watch?v=63MywJ9FYEg&amp;t=2s&amp;ab_channel=D.N.AGameProduction">Time To Tank</a>
       :
-      <p>A 3D game written in JavaScript using the Babylon.js framework. This game
-was part of a competition in which we won second prize, <em>TOP du TOP</em>
-(<a href="https://ds4h.univ-cotedazur.fr/retour-sur-la-remise-des-prix-games-on-web-2022">here</a>
-is a link to the award ceremony).</p>
+      <p>A 3D JavaScript game developed with the Babylon.js framework as part of a
+competition, where the team received second prize in the <em>TOP du TOP</em> awards.</p>
 
     </li>
 
     <li class="proj-item">
        <a href="https://github.com/arnaud-m/cryptator">Cryptator</a>
       :
-      <p>A cryptarithm solver based on constraint programming.</p>
+      <p>A cryptarithm solver based on constraint programming and experimental
+search strategies.</p>
 
     </li>
 
