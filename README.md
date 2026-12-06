@@ -1,84 +1,110 @@
-<!-- markdownlint-disable-next-line -->
-<div align="center">
+# Davide Fissore — Personal Website
 
-  <!-- markdownlint-disable-next-line -->
-  # Chirpy Jekyll Theme
+Source repository for [Davide Fissore's personal website](https://dfissore.github.io), built with Jekyll and the [Chirpy theme](https://github.com/cotes2020/jekyll-theme-chirpy).
 
-  A minimal, responsive, and feature-rich Jekyll theme for technical writing.
+The site presents my profile, research, CV, publications, projects, and technical posts.
 
-  [![Open in Dev Containers](https://img.shields.io/badge/Dev_Containers-Open-deepskyblue?logo=visualstudiocode)][open-container]&nbsp;
-  [![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy?&logo=RubyGems&logoColor=ghostwhite&label=gem&color=tomato)][gem]&nbsp;
-  [![GitHub license](https://img.shields.io/github/license/cotes2020/jekyll-theme-chirpy)][license]&nbsp;
-  [![CI](https://img.shields.io/github/actions/workflow/status/cotes2020/jekyll-theme-chirpy/ci.yml?logo=github)][ci]&nbsp;
-  [![Codacy Badge](https://img.shields.io/codacy/grade/4e556876a3c54d5e8f2d2857c4f43894?logo=codacy)][codacy]
+## Website sections
 
-  [**Live Demo** →][demo]
+- **Home:** short introduction and selected projects
+- **Posts:** technical articles on Docker, GitHub, LaTeX, Linux, OCaml, and scripts
+- **CV:** education, teaching, experience, publications, and projects
+- **Archives, categories, and tags:** browsing tools for articles
+- **Publications:** research output and conference presentations
 
-  [![Devices Mockup](https://chirpy-img.netlify.app/commons/devices-mockup.png)][demo]
+## Technology
 
-</div>
+- Jekyll and Chirpy
+- Ruby/Bundler and the Jekyll ecosystem
+- HTML, Liquid, SCSS, and JavaScript
+- Rollup and PurgeCSS for frontend assets
+- GitHub Actions and GitHub Pages for deployment
 
-## Features
+## Local development
 
-- Dark Theme
-- Localized UI language
-- Pinned Posts on Home Page
-- Hierarchical Categories
-- Trending Tags
-- Table of Contents
-- Last Modified Date
-- Syntax Highlighting
-- Mathematical Expressions
-- Mermaid Diagrams & Flowcharts
-- Dark Mode Images
-- Embed Media
-- Comment Systems
-- Built-in Search
-- Atom Feeds
-- PWA
-- Web Analytics
-- SEO & Performance Optimization
+### Prerequisites
 
-## Documentation
+- Ruby and Bundler
+- Node.js and npm
+- Jekyll dependencies from the repository's Gemfile
 
-To learn how to use, develop, and upgrade the project, please refer to the [Wiki][wiki].
+Install the Ruby and JavaScript dependencies:
 
-## Contributing
+```bash
+bundle install
+npm install
+```
 
-Contributions (_pull requests_, _issues_, and _discussions_) are what make the open-source community such an amazing place
-to learn, inspire, and create. Any contributions you make are greatly appreciated.
-For details, see the "[Contributing Guidelines][contribute-guide]".
+Start the local development server:
 
-## Credits
+```bash
+./tools/run.sh
+```
 
-### Contributors
+The site will usually be available at `http://127.0.0.1:4000`.
 
-Thanks to [all the contributors][contributors] involved in the development of the project!
+For live JavaScript rebuilding, run:
 
-[![all-contributors](https://contrib.rocks/image?repo=cotes2020/jekyll-theme-chirpy&columns=16)][contributors]
-<sub> — Made with [contrib.rocks](https://contrib.rocks)</sub>
+```bash
+npm run watch:js
+```
 
-### Third-Party Assets
+## Build
 
-This project is built on the [Jekyll][jekyllrb] ecosystem and some [great libraries][lib], and is developed using [VS Code][vscode] as well as tools provided by [JetBrains][jetbrains] under a non-commercial open-source software license.
+Build the complete production site:
 
-The avatar and favicon for the project's website are from [ClipartMAX][clipartmax].
+```bash
+make build-all
+```
+
+Alternatively, build and validate the Jekyll output with the repository test script:
+
+```bash
+./tools/test.sh
+```
+
+The generated site is written to `_site/`.
+
+## Repository layout
+
+- `_tabs/` — top-level pages such as Home, Posts, CV, and Publications
+- `_posts/` — dated technical articles
+- `_data/` — CV, projects, authors, and social metadata
+- `_includes/` — reusable Liquid partials
+- `_layouts/` — page and post templates
+- `_sass/` — theme and custom styles
+- `_javascript/` — source JavaScript files
+- `assets/` — images and public static assets
+- `tools/` — local server, build, and test scripts
+- `.github/workflows/pages-deploy.yml` — GitHub Pages deployment workflow
+
+## Adding content
+
+Create a Markdown file in `_posts/` using Jekyll front matter. For example:
+
+```markdown
+---
+title: My article title
+date: 2026-12-06 12:00:00 +0100
+categories: [Computer Science]
+tags: [jekyll]
+---
+
+Article content.
+```
+
+Page metadata and navigation can be updated in `_tabs/`, while personal details and project information are primarily stored in `_data/cv-data.yml` and `_config.yml`.
+
+## Deployment
+
+Pushing changes to the `master` branch triggers the GitHub Actions workflow. The workflow installs dependencies, rebuilds the frontend assets and Jekyll site, and publishes `_site/` to the `github-pages` branch.
+
+## Links
+
+- [Personal website](https://dfissore.github.io)
+- [GitHub profile](https://github.com/dfissore)
+- [LinkedIn](https://www.linkedin.com/in/davide-fissore/)
 
 ## License
 
-This project is published under [MIT License][license].
-
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[ci]: https://github.com/cotes2020/jekyll-theme-chirpy/actions/workflows/ci.yml?query=event%3Apush+branch%3Amaster
-[codacy]: https://app.codacy.com/gh/cotes2020/jekyll-theme-chirpy/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade
-[license]: https://github.com/cotes2020/jekyll-theme-chirpy/blob/master/LICENSE
-[open-container]: https://vscode.dev/redirect?url=vscode://ms-vscode-remote.remote-containers/cloneInVolume?url=https://github.com/cotes2020/jekyll-theme-chirpy
-[jekyllrb]: https://jekyllrb.com/
-[clipartmax]: https://www.clipartmax.com/middle/m2i8b1m2K9Z5m2K9_ant-clipart-childrens-ant-cute/
-[demo]: https://cotes2020.github.io/chirpy-demo/
-[wiki]: https://github.com/cotes2020/jekyll-theme-chirpy/wiki
-[contribute-guide]: https://github.com/cotes2020/jekyll-theme-chirpy/blob/master/docs/CONTRIBUTING.md
-[contributors]: https://github.com/cotes2020/jekyll-theme-chirpy/graphs/contributors
-[lib]: https://github.com/cotes2020/chirpy-static-assets
-[vscode]: https://code.visualstudio.com/
-[jetbrains]: https://www.jetbrains.com/?from=jekyll-theme-chirpy
+The site customization and content remain subject to the repository's license. The underlying Chirpy theme is available under the [MIT License](LICENSE).
