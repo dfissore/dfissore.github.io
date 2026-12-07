@@ -159,7 +159,7 @@ projects:
     - title: Elpi Formalization
       link: https://github.com/dfissore/elpi-formalization
       tagline: |
-        An ongoing, incomplete formalization of the Elpi language in Rocq. The project
+        An work in progress formalization of the Elpi language in Rocq. The project
         currently implements standard Prolog and includes a correctness proof for the
         first-order determinacy checker. The final goal is to formalize Elpi's
         language features, including higher-order unification in the pattern fragment.
