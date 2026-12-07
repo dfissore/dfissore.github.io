@@ -23,6 +23,11 @@ h6 {
   margin-bottom: 0;
 }
 
+.summary p {
+  text-align: justify;
+  text-justify: inter-word; /* Best for "book" style */
+}
+
 a {
   color: darken($theme-color, 15%);
   &:hover {
@@ -203,7 +208,11 @@ p {
     position: relative;
     overflow: visible;
     display: block;
+    text-align: justify;
     margin-bottom: 2px;
+    padding-left: 10px;    /* Indent amount for the 2nd line onwards */
+    text-indent: -10px;   /* Pulls the 1st line back to the start */
+
   }
 
   .upper-row .time,

@@ -15,13 +15,13 @@
     <div class="meta">
 
       <div class="upper-row">
-        <div class="time">{{ experience.time }}</div>
-        <h3 class="job-title">{{ experience.role }}</h3>
-        <div class="company">{{ experience.company }}</div>
+        <span class="time">{{ experience.time }}</span>
+        <span class="job-title">{{ experience.role }}</span>
+        <span class="company">{{ experience.company }}</span>
         {% if experience.details %}
-        <div class="details">
+        <span class="details">
           {{ experience.details | markdownify }}
-        </div><!--//details-->
+        </span><!--//details-->
         {% endif %}
 
       </div><!--//upper-row-->

@@ -16,16 +16,14 @@
   </div><!--//intro-->
   {% endif %}
 
-  <ul>
-    {% for project in projects.assignments %}
-      <li>
-        {% if project.link %} <a href="{{ project.link }}">{{ project.title }}</a>
-        {% else %} {{ project.title }}
-        {% endif %}
-        <span class="project-tagline">{{ project.tagline | markdownify }}</span>
-      </li>
-    {% endfor %}
-  </ul>
+  {% for project in projects.assignments %}
+    <div class="upper-row">
+      {% if project.link %} <a href="{{ project.link }}">{{ project.title }}</a>
+      {% else %} {{ project.title }}
+      {% endif %}
+      <span class="project-tagline">{{ project.tagline | markdownify }}</span>
+    </div>
+  {% endfor %}
 
 </section><!--//section-->
 {% endif %}
