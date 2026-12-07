@@ -15,8 +15,6 @@ icon: fas fa-list-alt
 
 {% include cv/experiences.html %}
 
-{% include cv/teaching.html %}
-
 {% include cv/certifications.html %}
 
 {% include cv/projects.html %}

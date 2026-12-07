@@ -6,7 +6,20 @@
 
   .sidebar-wrapper {
     position: static;
-    width: inherit;
+    width: 100%;
+    display: flex;
+  }
+
+  .sidebar-wrapper .profile-container,
+  .sidebar-wrapper .contact-container,
+  .sidebar-wrapper .languages-container,
+  .sidebar-wrapper .interests-container,
+  .sidebar-wrapper .education-container {
+    flex-basis: 100%;
+  }
+
+  .sidebar-wrapper .contact-list {
+    grid-template-columns: 1fr;
   }
 
   .wrapper {

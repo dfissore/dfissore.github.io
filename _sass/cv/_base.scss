@@ -9,6 +9,10 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+main {
+  line-height: 1.4;
+}
+
 h1,
 h2,
 h3,
@@ -16,6 +20,7 @@ h4,
 h5,
 h6 {
   font-weight: 700;
+  margin-bottom: 0;
 }
 
 a {
@@ -30,12 +35,16 @@ a {
 }
 
 p {
-  line-height: 1.5;
+  line-height: 1.4;
+}
+
+.item {
+  margin-bottom: 5pt;
 }
 
 .wrapper {
-  display: grid;
-  grid-template-columns: repeat(10, 1fr);
+  display: flex;
+  flex-direction: column;
   // background: $theme-color;
   max-width: 1200px;
   // margin: 0 auto;
@@ -44,19 +53,32 @@ p {
 }
 
 .sidebar-wrapper {
-  grid-column: span 3;
-  order: $sidebar-order;
+  width: 100%;
+  order: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
   background: #fff;
   color: black;
   a {
     color: black;
   }
   .profile-container {
-    padding: 30px;
-    //background: darken($theme-color, 10%);
-    // background: rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
+    padding: 30px;
     color: black;
+  }
+  .contact-container {
+    flex: 3 1 400px;
+  }
+  .languages-container,
+  .interests-container,
+  .education-container {
+    flex: 1 1 180px;
   }
   .name {
     font-size: 32px;
@@ -78,12 +100,16 @@ p {
   .avatar {
     //used for profile image
     max-width: 100px;
-    margin-bottom: 15px;
     border: 0px solid #fff;
     border-radius: 100%;
     box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+    display: block;
+    margin-bottom: 15px;       /* Adds space between image and name */
   }
   .contact-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 20px;
     .fas,
     .fab,
     .far {
@@ -93,6 +119,7 @@ p {
     }
     li {
       margin-bottom: 15px;
+      min-width: 0;
       &:last-child {
         margin-bottom: 0;
       }
@@ -114,12 +141,6 @@ p {
     margin-bottom: 5px;
   }
   .education-container {
-    .item {
-      margin-bottom: 15px;
-      &:last-child {
-        margin-bottom: 0;
-      }
-    }
     .meta {
       color: black;
       font-weight: 500;
@@ -160,10 +181,10 @@ p {
 }
 
 .main-wrapper {
-  grid-column: span 7;
-  order: $resume-order;
+  width: 100%;
+  order: 1;
   background: #fff;
-  padding: 60px;
+  padding: 10px 60px;
   .section-title {
     text-transform: uppercase;
     font-size: 20px;
@@ -174,44 +195,49 @@ p {
     margin-bottom: 20px;
   }
   .section {
-    margin-bottom: 60px;
+    margin-bottom: 30px;
   }
 
-  .experiences-section,
-  .educations-section {
-    .item {
-      margin-bottom: 30px;
-    }
-  }
   .upper-row,
   .second-upper-row {
     position: relative;
     overflow: visible;
+    display: block;
     margin-bottom: 2px;
-    display: flex;
   }
+
+  .upper-row .time,
+  .upper-row h3.degree,
+  .upper-row .university,
+  .upper-row .details,
+  .upper-row .company,
+  .upper-row h3.job-title {
+      display: inline;
+      margin-right: 5px;
+  }
+  /* CRITICAL: The paragraph inside the details must also be inline */
+  .upper-row .details p,
+  .project-tagline p {
+      display: inline;
+      margin: 0;
+      padding: 0;
+  }
+
   .job-title,
   .degree,
   .cert-title{
     color: $text-color;
     font-size: 16px;
     margin-top: 0;
-    margin-bottom: 3pt;
     font-weight: 500;
-    flex: 75%;
   }
   .time,
   .cert-url {
-    // position: absolute;
-    // right: 0;
-    // top: 0;
     color: $text-grey;
-    flex: 25%;
   }
   .company,
   .university,
   .cert-org {
-    margin-bottom: 10px;
     color: $text-grey;
   }
 
@@ -225,9 +251,6 @@ p {
   .projects-section {
     .intro {
       margin-bottom: 30px;
-    }
-    .item {
-      margin-bottom: 15px;
     }
   }
 
@@ -246,15 +269,11 @@ p {
     .intro {
       margin-bottom: 30px;
     }
-    .item {
-      margin-bottom: 15px;
-    }
   }
 }
 
 .skillset {
   .item {
-    margin-bottom: 15px;
     overflow: hidden;
   }
   .level-title {
@@ -275,7 +294,7 @@ p {
 .footer {
   padding-top: 30px;
   .copyright {
-    line-height: 1.6;
+    line-height: 1.4;
     color: $text-color-secondary;
     font-size: 13px;
   }

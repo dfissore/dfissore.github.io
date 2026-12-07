@@ -17,8 +17,6 @@ math: true
 
 {% include cv/publications.html %}
 
-{% include cv/teaching.html %}
-
 {% include cv/certifications.html %}
 
 {% include cv/projects.html %}

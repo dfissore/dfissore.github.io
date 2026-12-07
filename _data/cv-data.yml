@@ -73,25 +73,19 @@ education:
       start-time: 2023
       end-time: 2026
       details: |
-        Doctoral research on type theory and logic programming, with applications to
-        the Rocq proof assistant and Elpi. Developed a versatile type-class solver
-        and a static determinacy checker for Elpi programs, combining formal design,
-        implementation, experimentation, and scientific publication.
+        Title: Logic programming for interactive proofs : Type classes inference and determinacy analysis
     - degree: MSc in Computer Science
       university: Université Côte d'Azur
       start-time: 2021
       end-time: 2023
       details: |
-        Advanced studies in graph theory, logic, Boolean networks, type theory,
-        complexity, constraint programming, linear programming, and artificial
-        intelligence. Master's work focused on language theory and proof assistants.
+        M2 Informatique et Interactions
     - degree: BSc in Computer Science
       university: Université Côte d'Azur
       start-time: 2018
       end-time: 2021
       details: |
-        Solid foundation in Java, Python, C, OCaml, Lisp, JavaScript, SQL, data
-        structures, networking, and telecommunications.
+        L3 Informatique
 
 experiences:
   title: Experiences
@@ -99,53 +93,54 @@ experiences:
     - role: Doctoral Researcher in Computer Science
       time: 2023 $\rightarrow$ 2026
       time.full: October 2023 $\rightarrow$ October 2026
-      company: INRIA, Université Côte d'Azur
+      company: Université Côte d'Azur, INRIA
       details: |
         Designed and implemented research software for type theory and logic
         programming. Developed an extensible type-class solver for the Rocq proof
         assistant and a static determinacy checker for Elpi programs. Contributed to
         open-source components, evaluated prototypes experimentally, authored
         publications, and presented results at international conferences.
+    - role: Teaching Assistant
+      company: Université Côte d'Azur
+      time: 2023 $\rightarrow$ 2025
+      details: |
+        Functional Programming, Imperative Programming, Data Structures and C
     - role: Research Intern — Type Theory
       time.full: March 2023 $\rightarrow$ August 2023
       time: 2023
-      company: INRIA, Sophia Antipolis
+      company: Sophia Antipolis, INRIA
       details: |
         Designed and developed a type-class solver for the Rocq proof assistant using
         Elpi. Integrated the implementation with the Rocq-Elpi ecosystem and improved
         readability, customizability, and usability for library authors.
+    - role: Tutorship in Imperative Programming, C and Linux
+      company: Université Côte d'Azur
+      time: 2022 $\rightarrow$ 2023
     - role: Research Intern — Language Theory
-      time: 2022 $\rightarrow$ 2022
+      time: 2022
       time.full: June 2022 $\rightarrow$ August 2022
-      company: I3S Laboratory, Sophia Antipolis
+      company: Sophia Antipolis, I3S
       details: |
         Studied active automata learning through membership and equivalence queries.
         Applied learning techniques to visibly pushdown grammars and investigated
         XML-like language applications, from algorithmic analysis to implementation.
 
+
 teaching:
   title: Teaching at Université Côte d'Azur
   info:
-    # - role: Teaching Assistant in functional programming (48h)
-    #   time: Autumn 2025
-    # - role: Teaching Assistant in functional programming (64h)
-    #   time: Autumn 2024 $\rightarrow$ Spring 2025
-    # - role: Teaching Assistant in imperative programming (36h)
-    #   time: Spring 2024
-    # - role: Teaching Assistant in data structures and C programming (30h)
-    #   time: Autumn 2023
-    # - role: Tutorship in imperative programming, C and Linux (128h)
-    #   time: Spring 2023
-    # - role: Tutorship for the course Bases de l'informatique (12h)
-    #   time: Autumn 2022
-    - role: Teaching Assistant in functional programming
-      time: 2023 $\rightarrow$ 2025
-    - role: Teaching Assistant in imperative programming
-      time: 2024
-    - role: Teaching Assistant in data structures and C programming
-      time: 2023
-    - role: Tutorship in imperative programming, C and Linux
-      time: 2022 $\rightarrow$ 2023
+    - role: Teaching Assistant in functional programming (48h)
+      time: Autumn 2025
+    - role: Teaching Assistant in functional programming (64h)
+      time: Autumn 2024 $\rightarrow$ Spring 2025
+    - role: Teaching Assistant in imperative programming (36h)
+      time: Spring 2024
+    - role: Teaching Assistant in data structures and C programming (30h)
+      time: Autumn 2023
+    - role: Tutorship in imperative programming, C and Linux (128h)
+      time: Spring 2023
+    - role: Tutorship for the course Bases de l'informatique (12h)
+      time: Autumn 2022
 
 # certifications:
 #   title: Certifications
@@ -190,7 +185,7 @@ projects:
       link: https://dfissore.github.io/Learning-And-More?Home
       tagline: |
         An implementation and visualization of active-learning algorithms, including
-        **L*** and **TTT-VPA**, for exploring learning models and visibly pushdown
+        L* and TTT-VPA, for exploring learning models and visibly pushdown
         automata.
     - title: All Interval Series
       link: https://github.com/dfissore/All-Intervall-Series
@@ -254,7 +249,7 @@ publications:
     - title: Jouer avec des Cryptarithmes en Programmation par Contraintes
       link: "https://pfia23.icube.unistra.fr/conferences/jfpc/Actes_CH_PFIA2023__3_.pdf#page=93"
       authors: Arnaud Malapert, Margaux Schmied, `Davide Fissore`, Marie Pelleau, Ambre Picard Machetto
-      conference: JFPC, 2023 - (pag. 96-101)
+      conference: JFPC, 2023
 
 # skills:
 #     title: Skills &amp; Proficiency

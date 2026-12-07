@@ -22,7 +22,7 @@
         {% if project.link %} <a href="{{ project.link }}">{{ project.title }}</a>
         {% else %} {{ project.title }}
         {% endif %}
-        <div class="project-tagline">{{ project.tagline | markdownify }}</div>
+        <span class="project-tagline">{{ project.tagline | markdownify }}</span>
       </li>
     {% endfor %}
   </ul>

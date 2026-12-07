@@ -1,43 +1,66 @@
-@media print
-   {
-    @page {
-        size: A4;
-    }
-    body {
-      height: 100%;
-      font-size: 12pt;
-    }
-
-    img.avatar {
-      //   filter: grayscale(1);
-      //   -webkit-filter: greyscale(1);
-    }
-   .main-wrapper .time {
-      color: black !important;
-      white-space: nowrap;
-      position: absolute !important;
-      right: 0 !important;
-      top: 0 !important;
-      float: none !important; /* Disable the float that was causing confusion */
-   }
-    .sidebar-wrapper {
-        position: static;
-        float: left;
-        min-height: 270mm; 
-        width: 40%;
-        -webkit-print-color-adjust: exact; 
-    }
-
-    .remove-container.container-block {
-       display: none;
-    }
-
-    footer {
-       display: none;
-    }
-
-   li.pdf {
-    display: none !important;
+@media print {
+  @page {
+    size: A4;
   }
 
+  body {
+    height: 100%;
+    font-size: 12pt;
+  }
+
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .main-wrapper .time {
+    color: black !important;
+    white-space: nowrap;
+  }
+
+  .sidebar-wrapper {
+    width: 100%;
+    min-height: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    position: static;
+    float: none;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .sidebar-wrapper .profile-container {
+    flex: 1 1 35%;
+  }
+
+  .sidebar-wrapper .contact-container {
+    flex: 3 1 50%;
+  } 
+
+  .sidebar-wrapper .languages-container,
+  .sidebar-wrapper .interests-container {
+    display: none;
+  }
+
+  .sidebar-wrapper .contact-list {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .main-wrapper {
+    width: 100%;
+    float: none;
+  }
+
+  .remove-container.container-block {
+    display: none;
+  }
+
+  footer {
+    display: none;
+  }
+
+  li.pdf {
+    display: none !important;
+  }
 }
