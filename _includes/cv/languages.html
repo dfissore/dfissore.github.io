@@ -10,14 +10,13 @@
     {{ languages.title }}
   </h2>
 
-  <ul>
+  <div class="languagesset">
     {% for language in languages.info %}
-    <li>
-      {{ language.idiom }}
-      <span class="lang-desc">({{ language.level }})</span>
-    </li>
+    <span class="language">
+      {{ language.idiom }} ({{ language.level }})
+    </span>
     {% endfor %}
-  </ul>
+  </div>
 
 </section><!--//languages-section-->
 {% endif %}

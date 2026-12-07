@@ -159,7 +159,7 @@ projects:
     - title: Elpi Formalization
       link: https://github.com/dfissore/elpi-formalization
       tagline: |
-        An work in progress formalization of the Elpi language in Rocq. The project
+        A work in progress formalization of the Elpi language in Rocq. The project
         currently implements standard Prolog and includes a correctness proof for the
         first-order determinacy checker. The final goal is to formalize Elpi's
         language features, including higher-order unification in the pattern fragment.
@@ -239,12 +239,17 @@ publications:
       authors: Arnaud Malapert, Margaux Schmied, `Davide Fissore`, Marie Pelleau, Ambre Picard Machetto
       conference: JFPC, 2023
 
-# skills:
-#     title: Skills &amp; Proficiency
+skills:
+    title: Skills &amp; Proficiency
 
-#     toolset:
-#       - name: Python & Django
-#         level: 98%
+    toolset:
+      - name: Ocaml
+      - name: Rocq
+      - name: Lambda-Prolog
+      - name: C
+      - name: Python
+      - name: Javascript
+      - name: React
 
 languages:
   title: Languages

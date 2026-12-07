@@ -285,18 +285,8 @@ p {
   .item {
     overflow: hidden;
   }
-  .level-title {
-    font-size: 14px;
-    margin-top: 0;
-    margin-bottom: 12px;
-  }
-  .level-bar {
-    height: 12px;
-    background: $smoky-white;
-  }
-  .level-bar-inner {
-    height: 12px;
-    background: lighten($theme-color, 15%);
+  .language {
+
   }
 }
 
@@ -311,4 +301,9 @@ p {
   .fa-heart {
     color: $heart;
   }
+}
+
+.skillset .language:not(:last-child)::after,
+.languagesset .language:not(:last-child)::after {
+  content: ", ";
 }
