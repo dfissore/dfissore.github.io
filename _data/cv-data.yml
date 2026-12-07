@@ -30,18 +30,6 @@ sidebar:
   goodreads: # Number-Username, e.g. 123456-alandoe
   pdf: "{{site.baseurl}}/cv/print.html"
 
-  languages:
-    title: Languages
-    info:
-      - idiom: Italian
-        level: Native
-
-      - idiom: French
-        level: Proficient
-
-      - idiom: English
-        level: Proficient
-
   interests:
     title: Interests
     info:
@@ -257,6 +245,18 @@ publications:
 #     toolset:
 #       - name: Python & Django
 #         level: 98%
+
+languages:
+  title: Languages
+  info:
+    - idiom: Italian
+      level: Native
+
+    - idiom: French
+      level: Proficient
+
+    - idiom: English
+      level: Proficient
 
 footer: >
   Designed with <i class="fas fa-heart"></i> by <a

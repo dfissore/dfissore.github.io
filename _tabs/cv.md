@@ -23,3 +23,5 @@ icon: fas fa-list-alt
 
 {% include cv/skills.html %}
 
+{% include cv/languages.html %}
+

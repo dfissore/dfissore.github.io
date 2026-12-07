@@ -25,3 +25,5 @@ math: true
 
 {% include cv/skills.html %}
 
+{% include cv/languages.html %}
+
