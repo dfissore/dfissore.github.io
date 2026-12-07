@@ -13,9 +13,9 @@ sidebar:
   avatar: https://avatars.githubusercontent.com/u/79260701?v=4 #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
   # Sidebar links
-  email: dfissore99 [at] gmail.com
-  # phone: +39 331 3533735
-  timezone: Europe/Paris
+  email: dfissore99@gmail.com
+  phone: +39 331 3533735
+  # timezone: Europe/Paris
   # citizenship: Italian
   website: dfissore.github.io #do not add http://
   linkedin: davide-fissore
@@ -42,16 +42,16 @@ sidebar:
       - item: Classical music
         link:
 
-career-profile:
-  title: Career Profile
-  summary: |
-    Computer scientist with a PhD in type theory and logic programming, specialized
-    in proof assistants, extensible type-class systems, and static program analysis.
-    Experienced in designing and implementing research prototypes in OCaml and
-    Lambda-Prolog, integrating tools into established open-source ecosystems, and
-    communicating results through publications and teaching. Seeking to apply
-    formal methods, software engineering, and language tooling expertise to
-    research and engineering projects.
+# career-profile:
+#   title: Career Profile
+#   summary: |
+#     Computer scientist with a PhD in type theory and logic programming, specialized
+#     in proof assistants, extensible type-class systems, and static program analysis.
+#     Experienced in designing and implementing research prototypes in OCaml and
+#     Lambda-Prolog, integrating tools into established open-source ecosystems, and
+#     communicating results through publications and teaching. Seeking to apply
+#     formal methods, software engineering, and language tooling expertise to
+#     research and engineering projects.
 
 education:
   title: Education
@@ -61,7 +61,8 @@ education:
       start-time: 2023
       end-time: 2026
       details: |
-        Title: *Logic programming for interactive proofs : Type classes inference and determinacy analysis*
+        Title: *Logic programming for interactive proofs : Type classes inference and determinacy analysis*  
+        Defended: Sep. $16^{th}$, 2026
     - degree: MSc in Computer Science
       university: Université Côte d'Azur
       start-time: 2021
@@ -76,7 +77,7 @@ education:
         L3 Informatique
 
 experiences:
-  title: Experiences
+  title: Professional Experiences
   info:
     - role: Doctoral Researcher in Computer Science
       time: 2023 $\rightarrow$ 2026
@@ -159,10 +160,11 @@ projects:
     - title: Elpi Formalization
       link: https://github.com/dfissore/elpi-formalization
       tagline: |
-        A work in progress formalization of the Elpi language in Rocq. The project
-        currently implements standard Prolog and includes a correctness proof for the
-        first-order determinacy checker. The final goal is to formalize Elpi's
-        language features, including higher-order unification in the pattern fragment.
+        A work in progress formalization of the Elpi language in Rocq. 
+# The project
+# currently implements standard Prolog and includes a correctness proof for the
+# first-order determinacy checker. The final goal is to formalize Elpi's
+# language features, including higher-order unification in the pattern fragment.
     - title: tc — Type-Class Solver for Rocq in Elpi
       link: https://github.com/LPCIC/coq-elpi/tree/master/apps/tc
       tagline: |
@@ -175,17 +177,17 @@ projects:
         An implementation and visualization of active-learning algorithms, including
         L* and TTT-VPA, for exploring learning models and visibly pushdown
         automata.
-    - title: All Interval Series
-      link: https://github.com/dfissore/All-Intervall-Series
-      tagline: |
-        A Java constraint-solving implementation using
-        [Choco-solver](https://github.com/chocoteam/choco-solver), with multiple
-        solution strategies and symmetry breaking for improved performance.
-    - title: Time To Tank
-      link: https://www.youtube.com/watch?v=63MywJ9FYEg&t=2s&ab_channel=D.N.AGameProduction
-      tagline: |
-        A 3D JavaScript game developed with the Babylon.js framework as part of a
-        competition, where the team received second prize in the *TOP du TOP* awards.
+    # - title: All Interval Series
+    #   link: https://github.com/dfissore/All-Intervall-Series
+    #   tagline: |
+    #     A Java constraint-solving implementation using
+    #     [Choco-solver](https://github.com/chocoteam/choco-solver), with multiple
+    #     solution strategies and symmetry breaking for improved performance.
+    # - title: Time To Tank
+    #   link: https://www.youtube.com/watch?v=63MywJ9FYEg&t=2s&ab_channel=D.N.AGameProduction
+    #   tagline: |
+    #     A 3D JavaScript game developed with the Babylon.js framework as part of a
+    #     competition, where the team received second prize in the *TOP du TOP* awards.
     - title: Cryptator
       link: https://github.com/arnaud-m/cryptator
       tagline: |
@@ -240,16 +242,21 @@ publications:
       conference: JFPC, 2023
 
 skills:
-    title: Skills &amp; Proficiency
+    title: Coding
 
     toolset:
-      - name: Ocaml
+      - name: OCaml
       - name: Rocq
       - name: Lambda-Prolog
+      - name: Elpi
+      - name: Java
       - name: C
       - name: Python
       - name: Javascript
       - name: React
+      - name: Git/CI
+      - name: Linux
+      - name: opam
 
 languages:
   title: Languages

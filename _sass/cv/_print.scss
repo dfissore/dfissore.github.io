@@ -8,21 +8,8 @@
     font-size: 12pt;
   }
 
-  .wrapper {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .main-wrapper .time {
-    color: black !important;
-    white-space: nowrap;
-  }
-
   .sidebar-wrapper {
     width: 100%;
-    min-height: 0;
-    display: flex;
-    flex-wrap: wrap;
     align-items: flex-start;
     position: static;
     float: none;
@@ -62,5 +49,9 @@
 
   li.pdf {
     display: none !important;
+  }
+
+  #cv-body .sidebar-wrapper .profile-container {
+    padding: 10px; /* Reduced from 30px */
   }
 }
