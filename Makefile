@@ -10,11 +10,13 @@ games:
 build-games:
 	npx rollup -c --bundleConfigAsCjs --environment GAMES_ONLY:true
 
+minjs:
+	npx rollup -c --bundleConfigAsCjs
+
 install_js_deps:
 	npm ci && \
 	NODE_ENV=production npx rollup -c --bundleConfigAsCjs
 
 build-all:
 	$(MAKE) install_js_deps &&\
-	$(MAKE) build-games &&\
 	$(MAKE) build
