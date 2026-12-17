@@ -99,25 +99,6 @@ export default process.env.GAMES_ONLY
   build('post'),
   build('misc'),
   build('app', { src: SRC_PWA, dist: DIST_PWA }),
-  build('sw', { src: SRC_PWA, dist: DIST_PWA }),
-  {
-    input: 'assets/js/games/snake.ts',
-    output: {
-      file: 'assets/js/dist/games/snake.min.js',
-      format: 'es',
-      inlineDynamicImports: true,
-      sourcemap: !isProd
-    },
-    plugins: [
-      typescript({
-        compilerOptions: {
-          outDir: 'assets/js/dist/games'
-        }
-      }),
-      commonjs(),
-      nodeResolve(),
-      isProd && terser()
-    ]
-    },
+    build('sw', { src: SRC_PWA, dist: DIST_PWA }),
     ...gameBuilds
 ];
