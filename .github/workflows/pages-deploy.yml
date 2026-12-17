@@ -36,7 +36,7 @@ jobs:
       - name: Setup npm
         uses: actions/setup-node@v4
         with:
-          node-version: 20.10.0
+          node-version: 22
 
       - name: Set date (posted/updated)
         run: bash .github/workflows/set_date.sh
