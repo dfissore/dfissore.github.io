@@ -1,9 +1,11 @@
 import babel from '@rollup/plugin-babel';
 import terser from '@rollup/plugin-terser';
+import commonjs from '@rollup/plugin-commonjs';
 import { nodeResolve } from '@rollup/plugin-node-resolve';
 import yaml from '@rollup/plugin-yaml';
 import fs from 'fs';
 import pkg from './package.json';
+import typescript from '@rollup/plugin-typescript';
 
 const SRC_DEFAULT = '_javascript';
 const DIST_DEFAULT = 'assets/js/dist';
@@ -58,7 +60,38 @@ function build(filename, opts = {}) {
 
 cleanup(DIST_DEFAULT, DIST_PWA);
 
-export default [
+const gameDirectory = 'assets/js/games';
+const gameOutputDirectory = 'assets/js/dist/games';
+
+const gameBuilds = fs
+  .readdirSync(gameDirectory)
+  .filter((filename) => filename.endsWith('.ts'))
+  .map((filename) => {
+    const name = filename.replace(/\.ts$/, '');
+
+    return {
+      input: `${gameDirectory}/${filename}`,
+      output: {
+        file: `${gameOutputDirectory}/${name}.min.js`,
+        format: 'es',
+        inlineDynamicImports: true,
+        sourcemap: !isProd
+      },
+      plugins: [
+        typescript({
+          compilerOptions: {
+            outDir: gameOutputDirectory
+          }
+        }),
+        commonjs(),
+        nodeResolve(),
+        isProd && terser()
+      ]
+    };
+  });
+
+export default process.env.GAMES_ONLY
+  ? gameBuilds : [
   build('commons'),
   build('home'),
   build('categories'),
@@ -66,5 +99,25 @@ export default [
   build('post'),
   build('misc'),
   build('app', { src: SRC_PWA, dist: DIST_PWA }),
-  build('sw', { src: SRC_PWA, dist: DIST_PWA })
+  build('sw', { src: SRC_PWA, dist: DIST_PWA }),
+  {
+    input: 'assets/js/games/snake.ts',
+    output: {
+      file: 'assets/js/dist/games/snake.min.js',
+      format: 'es',
+      inlineDynamicImports: true,
+      sourcemap: !isProd
+    },
+    plugins: [
+      typescript({
+        compilerOptions: {
+          outDir: 'assets/js/dist/games'
+        }
+      }),
+      commonjs(),
+      nodeResolve(),
+      isProd && terser()
+    ]
+    },
+    ...gameBuilds
 ];
